@@ -1,5 +1,6 @@
 # Logic Pro iPad MIDI Editor
 
+- `E`: Show MIDI editor
 - Hold `⇧` to enter select mode
 
 ## Notes
