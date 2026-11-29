@@ -1,4 +1,4 @@
-# Logic Pro MIDI
+# Logic Pro MIDI Editor
 
 - `x`: Show MIDI editor
 - `⌘4`: Open the MIDI editor in a new window
