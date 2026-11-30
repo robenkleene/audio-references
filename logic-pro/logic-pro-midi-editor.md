@@ -1,11 +1,11 @@
 # Logic Pro MIDI Editor
 
-- `x`: Show MIDI editor
+- `E`: Show MIDI editor
 - `⌘4`: Open the MIDI editor in a new window
 
 ## Editing
 
-- Hit `t` to select a tool.
+- Hit `T` to select a tool.
 - Clicking a key, selects all notes in that key
 - `⌥↓` / `⌥↑`: Move note up or down
 - `⇧⌥↓` / `⇧⌥↑`: Move note up or down
@@ -18,7 +18,7 @@
 
 ### Velocity
 
-- Use the `Velocity Tool` and drag vertically on a note.
+- Use the `Velocity Tool` (`T V`) and drag vertically on a note.
 - Holding `⌃⌘` while hovering a note switches to the velocity tool
 - Use `Window > Step Editor` to change the velocity using with visual bars.
 
