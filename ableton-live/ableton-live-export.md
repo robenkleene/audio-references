@@ -1,14 +1,6 @@
 # Ableton Live Export
 
-- `⇧⌘R` / `File > Export Audio/Video...`
-
-## Song
-
-To export the whole song, loop the entire song first:
-
-1. `⌘A`: To select whole song
-2. `⌘L`: To loop selection
-3. `⇧⌘R` / `File > Export Audio/Video...`
+- `⇧⌘R` / `File > Export Audio/Video...` (to export the whole song use `⌘A` to select all first)
 
 ## Clips
 

@@ -6,7 +6,7 @@
 - To select all notes in a key, click the note in the piano roll
 - Use `⇧` click to select multiple non-contiguous MIDI notes
 - `0`, `Activate Note` / `Deactivate Note`: Toggle whether note plays back
-- `⇧⌘U`: Quantize
+- `⌘U`: Quantize
 
 ## Note Values
 
