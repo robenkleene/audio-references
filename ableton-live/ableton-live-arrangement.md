@@ -1,11 +1,16 @@
 # Ableton Live Arrangement
 
+The `Back to Arrangement` button (to the far right of the ruler, looks like a play button next to a hamburger button) appears if one or more tracks are playing session clips instead of the arrangement. The `Back to Arrangement` switches all tracks back to playing the arrangement.
+
+Each individual track also has a `Single Track Back to Arrangement` button (in a column below the global `Back to Arrangement` button) that switches just that track back to playing the arrangement.
+
 - `HOME` / `END`: Move the Insert Marker to the beginning or end of the track
 - `F10`: Back to arrangement
 
 ## Loop
 
 - `⌘L`: Toggle loop (the loop marker must be selected)
+- `⌥⌘←` / `⌥⌘→`: Move loop forward / backward
 - `⌘←` / `⌘→`: Shorten / lengthen loop
 
 ### Loop Whole Song
