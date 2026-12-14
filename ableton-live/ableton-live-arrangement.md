@@ -10,8 +10,10 @@ Each individual track also has a `Single Track Back to Arrangement` button (in a
 ## Loop
 
 - `⌘L`: Toggle loop (the loop marker must be selected)
+- `⇧⌘L`: Select notes in loop
 - `⌥⌘←` / `⌥⌘→`: Move loop forward / backward
 - `⌘←` / `⌘→`: Shorten / lengthen loop
+- `⌥␣`: Playback from loop start
 
 ### Loop Whole Song
 
