@@ -6,7 +6,7 @@ Each individual track also has a `Single Track Back to Arrangement` button (in a
 
 - `HOME` / `END`: Move the Insert Marker to the beginning or end of the track
 - `F10`: Back to arrangement
-- `⌥␣`: Play from selection (if the Loop Region is selected, this will playback the Loop Region)
+- `⌥␣`: Play from selection (if the `Loop Region` is selected, this will playback the Loop Region)
 - `⇧␣`: Pause / play (e.g., without starting again from the insert marker)
 - `⌘Scroll`: Zoom
 
@@ -45,3 +45,7 @@ To split a clip:
 ## Duration
 
 There's a time ruler at the bottom of the `Arrangement` view that shows the duration.
+
+## Locators
+
+Locators are the arrows that appear in the scrub area (below the `Loop Region`)
