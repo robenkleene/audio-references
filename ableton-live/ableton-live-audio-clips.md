@@ -16,8 +16,6 @@ The upper lower set of braces in the `Clip` view is for the `Start` and `End`.
 
 The loop section has a `Position` and `Length` which determine the looped section. If looping is disabled, the clip will just play once and end.
 
-A good workflow to temporarily focus on just a section of a clip is to set the `Loop` to just repeat the section being worked on.
-
 The upper set of braces in the `Clip` view is for the `Loop` (note that moving the `Loop` while both the `Loop` and `Start` and `End` braces are at the same spot *will move both the `Loop` and the `Start` and `End`).
 
 ## Scrubbing

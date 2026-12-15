@@ -2,6 +2,10 @@
 
 - `⇧⌘M`: Create a MIDI clip with a clip slot
 
+## Loop
+
+- `Loop`: In the `Clip View` toggle on `Loop` to loop the clip (e.g., to loop the clip in the arrangement)
+
 ## Follow Actions
 
 `Follow Actions` are used to perform an action after a clip plays.

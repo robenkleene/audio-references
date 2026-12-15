@@ -6,14 +6,13 @@ Each individual track also has a `Single Track Back to Arrangement` button (in a
 
 - `HOME` / `END`: Move the Insert Marker to the beginning or end of the track
 - `F10`: Back to arrangement
-- `F9`: Record
-- `⌥␣`: Play from selection
+- `⌥␣`: Play from selection (if the Loop Region is selected, this will playback the Loop Region)
 - `⇧␣`: Pause / play (e.g., without starting again from the insert marker)
 - `⌘Scroll`: Zoom
 
-## Loop
+## Loop Region
 
-- `⌘L`: Toggle loop (the loop marker must be selected)
+- `⌘L`: Toggle `Loop Selection` (the loop marker must be selected)
 - `⇧⌘L`: Select notes in loop
 - `⌥⌘←` / `⌥⌘→`: Move loop forward / backward
 - `⌘←` / `⌘→`: Shorten / lengthen loop
