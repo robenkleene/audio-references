@@ -7,6 +7,7 @@
 - Use `⇧` click to select multiple non-contiguous MIDI notes
 - `0`, `Activate Note` / `Deactivate Note`: Toggle whether note plays back
 - `⌘U`: Quantize
+- `⇧F`: Fold to only show keys with notes
 
 ## Note Values
 
