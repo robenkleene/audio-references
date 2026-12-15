@@ -1,6 +1,8 @@
 # Ableton Live Clips
 
 - `⇧⌘M`: Create a MIDI clip with a clip slot
+- `⌥⇥`: Change tabs (e.g., between `Notes`, `Envelope`, and `MPE`)
+- `⌥⇧<num>`: Switch to tab number (e.g., `Notes`, `Envelope`, and `MPE`)
 
 ## Loop
 
