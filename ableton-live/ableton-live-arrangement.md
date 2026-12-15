@@ -48,4 +48,9 @@ There's a time ruler at the bottom of the `Arrangement` view that shows the dura
 
 ## Locators
 
-Locators are the arrows that appear in the scrub area (below the `Loop Region`)
+Locators are the arrows that appear in the scrub area (below the `Loop Region`).
+
+The locator controls are to the right of the ruler.
+
+- `Set`: Add a locator at the playhead
+- Left and right arrow icons: Move to previous / next locator
