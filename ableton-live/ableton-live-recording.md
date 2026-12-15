@@ -1,5 +1,6 @@
 # Ableton Live Recording
 
+- `F9`: Record
 - There's two record buttons `Arrangement Record Button` (main record button) and `Session Record Button` (farther right from the `Arrangement Record Button`), use the appropriate one
 
 ## MIDI

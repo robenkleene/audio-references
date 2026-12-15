@@ -6,6 +6,10 @@ Each individual track also has a `Single Track Back to Arrangement` button (in a
 
 - `HOME` / `END`: Move the Insert Marker to the beginning or end of the track
 - `F10`: Back to arrangement
+- `F9`: Record
+- `⌥␣`: Play from selection
+- `⇧␣`: Pause / play (e.g., without starting again from the insert marker)
+- `⌘Scroll`: Zoom
 
 ## Loop
 
@@ -13,7 +17,6 @@ Each individual track also has a `Single Track Back to Arrangement` button (in a
 - `⇧⌘L`: Select notes in loop
 - `⌥⌘←` / `⌥⌘→`: Move loop forward / backward
 - `⌘←` / `⌘→`: Shorten / lengthen loop
-- `⌥␣`: Playback from loop start
 
 ### Loop Whole Song
 
@@ -39,3 +42,7 @@ To split a clip:
 
 1. Click in the clip to place the `Insert Marker`
 2. `Edit > Split` (`⌘E`)
+
+## Duration
+
+There's a time ruler at the bottom of the `Arrangement` view that shows the duration.
