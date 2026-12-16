@@ -1,7 +1,7 @@
 # Ableton Live Hot Swap
 
-- `⎋`: Finish hot-swap accepting current
-- `q`: Toggle hot-swap mode
+- `⎋`: Finish hot-swap accepting current (the `Device` must have focus)
+- `⇧Q`: Toggle hot-swap mode (this works on the device with focus, regardless if `Devices` have focus)
 - There isn't a way to cancel the hot-swap and return to the previous state
 
 ## Samples
