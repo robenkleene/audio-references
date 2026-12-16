@@ -10,6 +10,9 @@
 
 ## Focus
 
+- Live shows a thicker black outline around whichever section has focus
+- The usual easiest way to shift focus to a specific area is click an inactive part of that areas UI (like empty space). There aren't title bars that can be clicked.
+
 ### Browser
 
 Methods for getting focusing to the browser:
