@@ -70,7 +70,7 @@ Clip automation can either be `Modulation` or `Automation`. If a parameter doesn
 
 ### Copy & Paste
 
-- Clip automation can be cut and pasted by dragging out a selection over the enveloped and `right-click > Copy Envelope` (or just `⌘C`) and then `⌘V` to paste on another clip. Only the breakpoints need to be selected, e.g., if there's only single `Device On` breakpoint at the beginning of a clip, then only the section of the single breakpoint needs to be copied.
+- Clip automation can be cut and pasted by dragging out a selection over the enveloped and `right-click > Copy Envelope` (or just `⌘C`) and then `⌘V` to paste on another clip. Only the breakpoints need to be selected, e.g., if there's only single `Device On` breakpoint at the beginning of a clip, then only the section of the single breakpoint needs to be copied. You can use `⌘A` to select the whole envelope before copying, but that won't work for a single breakpoint, in that case just drag over the column dividers in the sequencer that overlap the breakpoint to select it.
 
 ### Troubleshooting
 
