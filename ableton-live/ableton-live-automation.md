@@ -1,5 +1,7 @@
 # Ableton Live Automation
 
+- `⇧A`: Toggle `Automation Mode`
+
 ## Types of Automation
 
 In `Session View`, a clip can have both `Modulation` and `Automation`, switch between them by choosing either option under `Clip View > Envelopes`. In `Arrangement View`, `Automation` is showing in the `Arrangement` timeline, and just `Modulation` is shown under `Clip View > Envelopes`.
