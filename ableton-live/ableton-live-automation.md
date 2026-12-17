@@ -1,22 +1,17 @@
 # Ableton Live Automation
 
-- You can show automation by a control either by changing its value, or, to show automation without changing the current value, right-click the control and choosing `Show Automation`
-- If automation is just setting a parameter to a single value (e.g., `Device On`), then you only need one point at the beginning (e.g., a second point at the end isn't necessary)
+## Types of Automation
 
-## Automation
+In `Session View`, a clip can have both `Modulation` and `Automation`, switch between them by choosing either option under `Clip View > Envelopes`. In `Arrangement View`, `Automation` is showing in the `Arrangement` timeline, and just `Modulation` is shown under `Clip View > Envelopes`.
 
-- Automation sets a parameter to a specific value
-- In Session View, Automation is by clip, while in the Arrangement View it's by track
-- If a parameter is being automated, a red dot is displayed on its control
+- `Modulation`: Is relative to the current value (boolean parameters, like `Device On`, cannot be modulated because they only have two values)
+- `Automation`: Is an absolute value.
 
-## Modulation
+## Control Key
 
-- Modulation is always relative to the parameters current value
-- Modulation is by clip both in the Arrangement and Session views
-- Modulated parameters change the section that's blue
-- If a parameter is being modulated, a blue dot is displayed on its control (note the blue dot does not seem to appear for clip-based automation)
-- Boolean parameters (like `Device On`) cannot be modulated because they only have two values
-- A green dot, means the parameter is linked to a macro
+- `Red`: Automation (dimmed out if `Automation` has been overridden)
+- `Blue`: Clip modulation envelope
+- `Green`: Modulation from a Macro or Max for Live modulator
 
 ### Multiplicative vs. Additive
 
@@ -59,6 +54,10 @@ There's a lock icon in the upper right of the `Arrangement View` for `Lock Envel
 
 - Moving the clip, will also move the automation data
 - `⌘D` will duplicate the clip *and the Automation Data
+
+### Overriding
+
+If you move a control that has Track Automation, the automation
 
 ### Master & Return Tracks
 
