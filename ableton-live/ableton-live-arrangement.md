@@ -51,3 +51,9 @@ The locator controls are to the right of the ruler.
 
 - `Set`: Add a locator at the playhead
 - Left and right arrow icons: Move to previous / next locator
+
+## Clips
+
+- Double-click an empty section to insert a MIDI clip
+- `⇧⌘D`: Double selection (moving later clips over)
+- `⌘I`: Insert silence (moving later clips over)
